@@ -2,7 +2,7 @@
 
 set -e
 
-LAYERS=(jq htmlq yq qrencode pcre2grep uuid http-cli gzip vipsthumbnail robotstxt)
+LAYERS=(jq htmlq yq qrencode pcre2grep uuid http-cli gzip vipsthumbnail robotstxt openssl)
 
 ARCH=${ARCH:-$(uname -m)}
 echo "Building all lambda-shell-layers for ${ARCH}..."

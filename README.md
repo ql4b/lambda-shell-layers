@@ -16,6 +16,7 @@ Pre-built Lambda layers containing common CLI tools and utilities for use with [
 - **gzip** - Gzip compression/decompression
 - **vipsthumbnail** - Fast image thumbnail generation via libvips
 - **robotstxt** - Google's robots.txt parser and matcher (RFC 9309)
+- **openssl** - The `openssl` command (signing, hashing, base64), on the runtime's OpenSSL 3 libraries
 
 ## Quick Start
 
