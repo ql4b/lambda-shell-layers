@@ -15,6 +15,7 @@ Pre-built Lambda layers containing common CLI tools and utilities for use with [
 - **http-cli** - Minimal HTTP client for shell scripts
 - **gzip** - Gzip compression/decompression
 - **vipsthumbnail** - Fast image thumbnail generation via libvips
+- **robotstxt** - Google's robots.txt parser and matcher (RFC 9309)
 
 ## Quick Start
 
